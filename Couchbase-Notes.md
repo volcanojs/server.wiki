@@ -15,3 +15,19 @@
     ```
     SELECT CHILD_KEY.SUB_CHILD_KEY FROM ${BUCKET_NAME} USE KEYS '${DOC_ID}';
     ```
+
+4. Result: Select Anything (*, Key, Key.ChildKey) from Non-existing Document
+
+    ```
+    {
+      "results": []
+    }
+    ```
+
+5. Result: Select Non-existing Key from Existing Document
+
+    ```
+    [
+      {}
+    ]
+    ```
