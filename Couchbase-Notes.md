@@ -31,3 +31,49 @@
       {}
     ]
     ```
+
+-----
+
+**Sample Data for 6, 7: Bucket `example`**
+
+    ```
+    // document ID: 1
+    {
+      "content": "this is the 1st document"
+    }
+    // document ID: 2
+    {
+      "content": "this is the 2nd document"
+    }
+    ```
+
+6. SELECT {META(`example`).id:`example`}.* FROM `example`
+
+    ```
+    [
+      {
+        "1": {
+          "content": "this is the 1st document"
+        },
+        "2": {
+          "content": "this is the 2nd document"
+        }
+      }  
+    ]
+    ```
+
+7. SELECT META(`example`).id,`example`.* FROM `example`
+    ```
+    [
+      {
+        "id": "1",
+        "content": "this is the 1st document"
+      },
+      {
+        "id": "2",
+        "content": "this is the 2nd document"
+      }
+    ]
+    ```
+
+7. 
